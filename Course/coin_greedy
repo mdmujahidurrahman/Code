@@ -1,0 +1,46 @@
+
+#include <bits/stdc++.h>
+using namespace std;
+
+#define fast_io ios::sync_with_stdio(false); cin.tie(nullptr);
+#define ll long long
+#define nl '\n'
+
+int main()
+{
+    fast_io;
+
+    int n, amount;
+    cin >> n >> amount;
+
+    vector<int> coin(n);
+
+    for(int i = 0; i < n; i++)
+        cin >> coin[i];
+
+    sort(coin.rbegin(), coin.rend());
+
+    int cnt = 0;
+
+    cout << "Selected Coins: " << nl;
+
+    for(int i = 0; i < n; i++)
+    {
+        int take = amount / coin[i];
+
+        if(take > 0)
+        {
+            cout << coin[i] << " -> " << take << nl;
+
+            cnt += take;
+            amount %= coin[i];
+        }
+    }
+
+    if(amount != 0)
+        cout << "Exact amount cannot be formed" << nl;
+    else
+        cout << "Minimum Coins: " << cnt << nl;
+
+    return 0;
+}

@@ -1,0 +1,1 @@
+{"name":"Local: spoj_aps","url":"e:\\CP\\PrimeContest\\spoj_aps.cpp","tests":[{"id":1775366908655,"input":"3\n2\n3\n4\n","output":"2\n5\n7\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\CP\\PrimeContest\\spoj_aps.cpp","group":"local","local":true}

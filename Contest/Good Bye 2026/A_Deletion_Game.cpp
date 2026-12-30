@@ -1,9 +1,3 @@
-/*
-BISMILLAH HIR RAHMAN NIR RAHIM
-Md Mujahidur Rahman
-Department of CSE
-Netrokona University, Bangladesh
-*/
 
 #include <bits/stdc++.h>
 using namespace std;
@@ -12,8 +6,7 @@ using namespace std;
     ios::sync_with_stdio(false); \
     cin.tie(nullptr);
 #define ll long long
-#define nl '\n'
-#define gcd __gcd
+
 
 int main()
 {
@@ -27,15 +20,15 @@ int main()
         int n;
         cin >> n;
         vector<ll> a(n);
-        map<int, int> mp;
+        
 
         for (int i = 0; i < n; i++)
         {
             cin >> a[i];
-            mp[a[i]]++;
+           
         }
 
-        int cnt = 0;
+        int c = 0;
         for (int k = n - 1; k >= 0; k--)
         {
             for (int i = 0; i < n; i++)
@@ -44,7 +37,7 @@ int main()
                 for (int j = i; j < n; j++)
                 {
                     if (a[i] + a[j]==a[k]){
-                         cnt++;
+                         c++;
                          f=1;
                          break;
 
@@ -55,7 +48,7 @@ int main()
             }
         }
 
-        cout << cnt << endl;
+        cout << c << endl;
     }
 
     return 0;
